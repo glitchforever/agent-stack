@@ -1,0 +1,19 @@
+# ═══ GLITCH AGENT GUARDRAILS ═══
+# These protect you. Set them before anything runs.
+
+risk:
+  max_per_trade: 5.00
+  daily_loss_cap: 15.00
+  max_trades_per_day: 5
+  kill_switch_pct: 0.40
+
+behavior:
+  paper_mode: true        # START HERE — always
+  alert_on_every_trade: true
+  require_confirmation: false
+
+# Go live checklist:
+# [ ] 50+ paper trades completed
+# [ ] 50%+ win rate
+# [ ] Profit factor > 1.2
+# [ ] Guardrails tested and working

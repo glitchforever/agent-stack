@@ -1,0 +1,19 @@
+{
+  "name": "glitch-agent-stack",
+  "version": "1.0.0",
+  "description": "Glitch Network — AI Agent Starter Stack",
+  "main": "agents/weather.js",
+  "scripts": {
+    "start": "node agents/weather.js",
+    "weather": "node agents/weather.js",
+    "crypto": "node agents/crypto.js",
+    "social": "node agents/social.js",
+    "deals": "node agents/deals.js",
+    "outreach": "node agents/outreach.js",
+    "dashboard": "open dashboard/index.html"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.0",
+    "node-fetch": "^3.3.0"
+  }
+}

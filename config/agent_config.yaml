@@ -1,0 +1,35 @@
+# ═══ GLITCH AGENT CONFIG ═══
+
+agents:
+  weather:
+    enabled: true
+    scan_interval: 1800    # 30 minutes
+    cities: [NYC, Chicago, Miami, LA, Denver, Austin, Philly, Dallas, Phoenix, Houston]
+    min_gap: 4.0
+    max_entry_cents: 20
+
+  crypto:
+    enabled: false         # Enable after paper testing
+    symbols: [BTC-USD]
+    strategy: mean_reversion
+    z_score_threshold: 1.8
+    min_confidence: 0.70
+    cooldown_seconds: 120
+
+  social:
+    enabled: false
+    platforms: [instagram, twitter, tiktok]
+    max_posts_per_day: 3
+
+  deals:
+    enabled: false
+    markets: [NYC]
+    min_roi: 0.20
+
+  outreach:
+    enabled: false
+    max_emails_per_day: 50
+
+alerts:
+  telegram: true
+  email: false
