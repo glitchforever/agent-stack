@@ -7,6 +7,7 @@
     "start": "node agents/weather.js",
     "weather": "node agents/weather.js",
     "crypto": "node agents/crypto.js",
+    "continuation": "node agents/continuation.js",
     "social": "node agents/social.js",
     "deals": "node agents/deals.js",
     "outreach": "node agents/outreach.js",
